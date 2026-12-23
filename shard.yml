@@ -1,0 +1,10 @@
+name: ara3998
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Family Money Diary — financial diary of family money education with timeline, milestones and monthly retrospective (ARA 3998, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3998:
+    main: src/main.cr
