@@ -1,0 +1,33 @@
+{
+ "n": 3998,
+ "name": "Family Money Diary",
+ "function": "financial diary of family money education with timeline, milestones and monthly retrospective",
+ "palette": "#e879f9",
+ "layout": "bench",
+ "port": 39980,
+ "defaults": [
+  48.0,
+  3.0,
+  1800.0,
+  1500.0
+ ],
+ "result": [
+  300.0,
+  100.0,
+  16.67,
+  16.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Months covered",
+  "Total money in",
+  "Total money out"
+ ],
+ "outputs": [
+  "Net over the period",
+  "Average net per month",
+  "Kept share of money in (%)",
+  "Entries per month"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"68\" r=\"38\" fill=\"none\" stroke=\"#e879f9\" stroke-width=\"8\"/><path d=\"M60 68 V44 M60 68 L78 78\" stroke=\"#e879f9\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M46 14 H74 M60 14 V30\" stroke=\"#e879f9\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
